@@ -1,0 +1,4 @@
+interface:
+  display_name: "LibTV MiniMax H3（OpenClaw）"
+  short_description: "在 OpenClaw 中先验生图接口，再执行 LibTV H3 广告工作流"
+  default_prompt: "使用 $libtv-minimax-h3-openclaw，先完成生图与平台门禁、制作清单和四模块执行稿；执行任何画布写入或付费生成前向我确认。"

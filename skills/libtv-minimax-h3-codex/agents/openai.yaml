@@ -1,0 +1,4 @@
+interface:
+  display_name: "LibTV MiniMax H3（Codex）"
+  short_description: "在 Codex 中规划并执行 LibTV MiniMax H3 广告工作流"
+  default_prompt: "使用 $libtv-minimax-h3-codex，先完成平台门禁、制作清单和四模块执行稿；执行任何画布写入或付费生成前向我确认。"
